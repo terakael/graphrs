@@ -1,0 +1,30 @@
+[package]
+name = "graphrs"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+name = "graphrs"
+path = "src/lib.rs"
+
+[[bin]]
+name = "cal"
+path = "src/bin/cal.rs"
+
+[[bin]]
+name = "mail"
+path = "src/bin/mail.rs"
+
+[dependencies]
+anyhow = "1"
+base64 = "0.22"
+bytes = "1.11.1"
+chrono = { version = "0.4", features = ["serde"] }
+clap = { version = "4", features = ["derive"] }
+htmd = "0.1"
+regex = { version = "1", features = ["std"] }
+reqwest = { version = "0.12", features = ["json"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+tokio = { version = "1", features = ["full"] }
